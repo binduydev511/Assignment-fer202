@@ -54,7 +54,7 @@ export const About = () => {
               </p>
               <ul>
                 <li><strong>Arrow Functions:</strong> Used for all functional components, selectors, and utility mappings.</li>
-                <li><strong>Template Literals:</strong> Used to inject dynamic properties (e.g. <code>`Price: ${price} đ`</code> and active class designations).</li>
+                <li><strong>Template Literals:</strong> Used to inject dynamic properties (e.g. <code>{"`Price: ${price} đ`"}</code> and active class designations).</li>
                 <li><strong>Destructuring:</strong> Extensively applied to props, state fields, and action payloads.</li>
               </ul>
             </Accordion.Body>

@@ -24,13 +24,17 @@ export const Home = () => {
   let maxDiscountPercent = 0;
 
   items.forEach(laptop => {
-    const origPrice = parseFloat(laptop.price.replace(/\./g, ''));
-    const currPrice = parseFloat(laptop.currentPrice.replace(/\./g, ''));
-    if (origPrice && currPrice && origPrice > currPrice) {
-      const discount = ((origPrice - currPrice) / origPrice) * 100;
-      if (discount > maxDiscountPercent) {
-        maxDiscountPercent = discount;
-        topDiscountedLaptop = laptop;
+    if (laptop && laptop.price && laptop.currentPrice) {
+      const priceStr = String(laptop.price);
+      const currPriceStr = String(laptop.currentPrice);
+      const origPrice = parseFloat(priceStr.replace(/\./g, ''));
+      const currPrice = parseFloat(currPriceStr.replace(/\./g, ''));
+      if (origPrice && currPrice && origPrice > currPrice) {
+        const discount = ((origPrice - currPrice) / origPrice) * 100;
+        if (discount > maxDiscountPercent) {
+          maxDiscountPercent = discount;
+          topDiscountedLaptop = laptop;
+        }
       }
     }
   });
