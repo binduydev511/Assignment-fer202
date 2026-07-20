@@ -9,12 +9,12 @@
       "image": "laptop1.png"
     },
     {
-      "id": "2",
       "name": "Laptop ACER Aspire 3 A315-59-51X8",
       "description": "Intel Core i5-1235U, Ram 8GB, SSD 512GB, màn hình 15.6 inch FHD, Win 11 bản quyền, màu bạc, chính hãng, bảo hành 12 tháng",
-      "price": "17.990.000",
-      "currentPrice": "11.990.000",
-      "image": "laptop2.jpg"
+      "price": "15.000.000",
+      "currentPrice": "10.000.000",
+      "image": "laptop2.jpg",
+      "id": "2"
     },
     {
       "id": "3",
@@ -79,6 +79,22 @@
       "price": "21.990.000",
       "currentPrice": "17.490.000",
       "image": "laptop10.png"
+    },
+    {
+      "name": "AI Coding Laptop",
+      "description": "Intel Core Ultra 9, 32GB RAM, 1TB SSD, Neural Processing Unit",
+      "price": "35.000.000",
+      "currentPrice": "30.000.000",
+      "image": "laptop1.png",
+      "id": "1784532290382"
+    },
+    {
+      "name": "AI Coding Laptop",
+      "description": "Intel Core Ultra 9, 32GB RAM, 1TB SSD, Neural Processing Unit",
+      "price": "35.000.000",
+      "currentPrice": "30.000.000",
+      "image": "laptop1.png",
+      "id": "1784532724722"
     }
   ]
 }
