@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useParams, Link, useNavigate } from 'react-redux';
+import { useParams, Link, useNavigate } from 'react-router-dom';
 import { useSelector, useDispatch } from 'react-redux';
 import { Container, Card, Button, Spinner, Alert, Row, Col } from 'react-bootstrap';
 import { fetchProducts, toggleComparison } from '../store/productSlice';
