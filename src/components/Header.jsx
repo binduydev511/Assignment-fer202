@@ -17,15 +17,15 @@ export const Header = () => {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto gap-2">
-            <Nav.Link as={NavLink} to="/" end className={({ isActive }) => isActive ? 'nav-link-custom active' : 'nav-link-custom'}>
+            <NavLink to="/" end className={({ isActive }) => `nav-link nav-link-custom ${isActive ? 'active' : ''}`}>
               Home
-            </Nav.Link>
-            <Nav.Link as={NavLink} to="/feature" className={({ isActive }) => isActive ? 'nav-link-custom active' : 'nav-link-custom'}>
+            </NavLink>
+            <NavLink to="/feature" className={({ isActive }) => `nav-link nav-link-custom ${isActive ? 'active' : ''}`}>
               Product Manager
-            </Nav.Link>
-            <Nav.Link as={NavLink} to="/about" className={({ isActive }) => isActive ? 'nav-link-custom active' : 'nav-link-custom'}>
+            </NavLink>
+            <NavLink to="/about" className={({ isActive }) => `nav-link nav-link-custom ${isActive ? 'active' : ''}`}>
               About
-            </Nav.Link>
+            </NavLink>
           </Nav>
           
           <Nav className="ms-auto align-items-center gap-3">

@@ -8,7 +8,7 @@ import InfoDisplayFunctional from '../components/InfoDisplayFunctional';
 
 export const Home = () => {
   const dispatch = useDispatch();
-  const { items, loading } = useSelector((state) => state.products);
+  const { items, loading, comparisonList } = useSelector((state) => state.products);
 
   useEffect(() => {
     if (items.length === 0) {
@@ -87,7 +87,7 @@ export const Home = () => {
             <Col md={4}>
               <InfoDisplayFunctional 
                 title="Comparison List" 
-                value={useSelector((state) => state.products.comparisonList.length)}
+                value={comparisonList.length}
                 subtext="Laptops currently selected for comparison"
                 icon="📊"
                 colorClass="gradient-sunset"
